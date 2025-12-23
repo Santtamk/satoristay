@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: hsl(154 35% 28%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-background: hsl(40 20% 97%);
+  --color-foreground: hsl(222 10% 15%);
+  --color-muted: hsl(30 10% 85%);
+  --color-muted-foreground: hsl(220 10% 30%); /* Darkened for AA */
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(222 10% 15%);
+  --color-border: hsl(220 13% 91%);
+  
+  --font-sans: "Manrope", sans-serif;
+  
+  --animate-fade-up: fadeUp 0.5s ease-out forwards;
+  
+  @keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Custom Utilities if needed, or layer utilities */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+  .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+}
+
+/* Base styles */
+:root {
+  --radius: 0.5rem;
+}
+
+*{
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
