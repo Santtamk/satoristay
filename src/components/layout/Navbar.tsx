@@ -26,7 +26,15 @@ const Navbar = () => {
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <a href="#" className="text-2xl font-bold tracking-tight font-sans text-foreground">
+        <a 
+          href="#" 
+          className={cn(
+            "text-2xl font-bold tracking-tight font-sans transition-all",
+            scrolled 
+              ? "text-foreground" 
+              : "text-foreground drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
+          )}
+        >
           {CONTENT.nav.logo}
         </a>
 
@@ -36,19 +44,29 @@ const Navbar = () => {
             <a
               key={link.name}
               href={link.href}
-              className="text-foreground/80 hover:text-primary transition-colors font-medium text-sm"
+              className={cn(
+                "font-medium text-sm transition-all",
+                scrolled
+                  ? "text-foreground/80 hover:text-primary"
+                  : "text-foreground/90 hover:text-primary drop-shadow-[0_1px_3px_rgba(0,0,0,0.3)]"
+              )}
             >
               {link.name}
             </a>
           ))}
-          <button className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-medium hover:opacity-90 transition-opacity text-sm">
+          <button className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-medium hover:opacity-90 transition-opacity text-sm shadow-md">
             {CONTENT.nav.cta}
           </button>
         </div>
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-foreground"
+          className={cn(
+            "md:hidden transition-all",
+            scrolled 
+              ? "text-foreground" 
+              : "text-foreground drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
+          )}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
         >

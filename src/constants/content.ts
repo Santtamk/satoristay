@@ -57,13 +57,12 @@ export const CONTENT = {
     ],
   },
   rooms: {
-    title: "Our Sanctuaries",
+    title: "Our Sanctuary",
     subtitle: "Designed for clarity, comfort, and calm.",
     items: [
       {
         id: 1,
         name: "The Zen Suite",
-        price: "$250",
         capacity: "2 Guests",
         bed: "King Bed",
         image: "https://images.unsplash.com/photo-1616594039964-40891a90963d?q=80&w=1200&auto=format&fit=crop",
@@ -76,7 +75,6 @@ export const CONTENT = {
       {
         id: 2,
         name: "Minimalist Studio",
-        price: "$180",
         capacity: "2 Guests",
         bed: "Queen Bed",
         image: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?q=80&w=1200&auto=format&fit=crop",
@@ -88,7 +86,6 @@ export const CONTENT = {
       {
         id: 3,
         name: "Garden Villa",
-        price: "$450",
         capacity: "4 Guests",
         bed: "2 King Beds",
         image: "https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1200&auto=format&fit=crop",

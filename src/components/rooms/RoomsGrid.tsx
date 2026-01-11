@@ -54,17 +54,11 @@ const RoomsGrid = () => {
                 </button>
               </div>
 
-              <div className="flex justify-between items-start">
-                <div>
-                  <h3 className="text-xl font-medium text-foreground mb-1">{room.name}</h3>
-                  <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                    <span className="flex items-center gap-1"><Users size={14} /> {room.capacity}</span>
-                    <span className="flex items-center gap-1"><Bed size={14} /> {room.bed}</span>
-                  </div>
-                </div>
-                <div className="text-right">
-                  <span className="text-lg font-bold text-primary block">{room.price}</span>
-                  <span className="text-xs text-muted-foreground">/ night</span>
+              <div>
+                <h3 className="text-xl font-medium text-foreground mb-1">{room.name}</h3>
+                <div className="flex items-center gap-4 text-sm text-muted-foreground">
+                  <span className="flex items-center gap-1"><Users size={14} /> {room.capacity}</span>
+                  <span className="flex items-center gap-1"><Bed size={14} /> {room.bed}</span>
                 </div>
               </div>
             </motion.div>
